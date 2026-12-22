@@ -1,0 +1,29 @@
+ok  Bennett5  n=154 p=3 rss_model=5.2404744073E-04 rss_certified=5.2404744073E-04 rel=6.84E-12
+ok  BoxBOD    n=  6 p=2 rss_model=1.1680088766E+03 rss_certified=1.1680088766E+03 rel=3.81E-11
+ok  Chwirut1  n=214 p=3 rss_model=2.3844771393E+03 rss_certified=2.3844771393E+03 rel=3.92E-12
+ok  Chwirut2  n= 54 p=3 rss_model=5.1304802941E+02 rss_certified=5.1304802941E+02 rel=6.11E-12
+ok  DanWood   n=  6 p=2 rss_model=4.3173084083E-03 rss_certified=4.3173084083E-03 rel=2.08E-12
+ok  ENSO      n=168 p=9 rss_model=7.8853978668E+02 rss_certified=7.8853978668E+02 rel=3.69E-12
+ok  Eckerle4  n= 35 p=3 rss_model=1.4635887487E-03 rss_certified=1.4635887487E-03 rel=1.88E-11
+ok  Gauss1    n=250 p=8 rss_model=1.3158222432E+03 rss_certified=1.3158222432E+03 rel=2.57E-12
+ok  Gauss2    n=250 p=8 rss_model=1.2475282092E+03 rss_certified=1.2475282092E+03 rel=2.48E-11
+ok  Gauss3    n=250 p=8 rss_model=1.2444846360E+03 rss_certified=1.2444846360E+03 rel=1.06E-11
+ok  Hahn1     n=236 p=7 rss_model=1.5324382854E+00 rss_certified=1.5324382854E+00 rel=2.57E-11
+ok  Kirby2    n=151 p=5 rss_model=3.9050739624E+00 rss_certified=3.9050739624E+00 rel=2.33E-12
+ok  Lanczos1  n= 24 p=6 rss_model=3.9833187760E-21 rss_certified=1.4307867721E-25 rel=2.78E+04
+ok  Lanczos2  n= 24 p=6 rss_model=2.2299428127E-11 rss_certified=2.2299428125E-11 rel=1.03E-10
+ok  Lanczos3  n= 24 p=6 rss_model=1.6117193594E-08 rss_certified=1.6117193594E-08 rel=2.65E-11
+ok  MGH09     n= 11 p=4 rss_model=3.0750560385E-04 rss_certified=3.0750560385E-04 rel=2.48E-12
+ok  MGH10     n= 16 p=3 rss_model=8.7945855171E+01 rss_certified=8.7945855171E+01 rel=1.75E-12
+ok  MGH17     n= 33 p=5 rss_model=5.4648946975E-05 rss_certified=5.4648946975E-05 rel=3.12E-12
+ok  Misra1a   n= 14 p=2 rss_model=1.2455138894E-01 rss_certified=1.2455138894E-01 rel=3.54E-11
+ok  Misra1b   n= 14 p=2 rss_model=7.5464681533E-02 rss_certified=7.5464681533E-02 rel=5.59E-12
+ok  Misra1c   n= 14 p=2 rss_model=4.0966836971E-02 rss_certified=4.0966836971E-02 rel=7.12E-12
+ok  Misra1d   n= 14 p=2 rss_model=5.6419295283E-02 rss_certified=5.6419295283E-02 rel=6.26E-12
+ok  Nelson    n=128 p=3 rss_model=3.7976833176E+00 rss_certified=3.7976833176E+00 rel=1.19E-11
+ok  Rat42     n=  9 p=3 rss_model=8.0565229338E+00 rss_certified=8.0565229338E+00 rel=1.40E-12
+ok  Rat43     n= 15 p=4 rss_model=8.7864049080E+03 rss_certified=8.7864049080E+03 rel=4.19E-12
+ok  Roszman1  n= 25 p=4 rss_model=4.9484847331E-04 rss_certified=4.9484847331E-04 rel=6.26E-13
+ok  Thurber   n= 37 p=7 rss_model=5.6427082397E+03 rss_certified=5.6427082397E+03 rel=5.83E-12
+
+0 model(s) failed the certified-RSS check
